@@ -15,5 +15,7 @@ A fictional family-owned grocery chain operating 6 mid-sized stores, selling mai
 * Inventory
 * Employees
 * Orders
+# Versions:
+1.0.0 - Release
 # DISCLAIMER:
 This is a fictional database for a fictional company. Names, characters, businesses, places, events and incidents are either the products of the author’s imagination or used in a fictitious manner. Any resemblance to actual persons, living or dead, or actual events is purely coincidental.
