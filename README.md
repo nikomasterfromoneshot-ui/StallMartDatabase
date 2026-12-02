@@ -9,12 +9,14 @@ A fictional family-owned grocery chain operating 6 mid-sized stores, selling mai
 4. Create a database named StallMartDatabase in phpMyAdmin
 5. Import the StallMartDatabase.sql file and then click Go
 # Tables:
-* Store Locations
+* StoreLocations
 * Products
+* SupplierReps
 * Suppliers
 * Inventory
 * Employees
 * Orders
+* Order_items
 # Versions:
 1.0.0 - Release
 # DISCLAIMER:
