@@ -1,5 +1,5 @@
 # StallMartDatabase
-A family-owned grocery chain operating 6 mid-sized stores, selling mainly food.
+A fictional family-owned grocery chain operating 6 mid-sized stores, selling mainly food, furniture and household goods.
 # Created by:
 * Ezekiel Nathan C. Guinto
 # Setup Process:
