@@ -8,7 +8,7 @@ A family-owned grocery chain operating 6 mid-sized stores, selling mainly food.
 3. Go to http://localhost/phpmyadmin
 4. Create a database named StallMartDatabase in phpMyAdmin
 5. Import the StallMartDatabase.sql file and then click Go
-# Content:
+# Tables:
 * Store Locations
 * Products
 * Suppliers
