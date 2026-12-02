@@ -16,7 +16,7 @@ A fictional family-owned grocery chain operating 6 mid-sized stores, selling mai
 * Inventory
 * Employees
 * Orders
-* Order_items
+* OrderItems
 # Versions:
 1.0.0 - Release
 # DISCLAIMER:
